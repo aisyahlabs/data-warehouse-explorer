@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Warehouse Explorer</title>
+
+    <!-- Tema Docsify -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+
+    <!-- Pengaturan tampilan -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="app"></div>
+
+    <script>
+        window.$docsify = {
+            name: 'Data Warehouse Explorer',
+            nameLink: '#/',
+            homepage: 'README.md',
+            loadSidebar: true,
+            subMaxLevel: 2,
+            auto2top: true,
+            relativePath: false,
+
+            search: {
+                placeholder: 'Cari materi...',
+                noData: 'Materi tidak ditemukan',
+                depth: 3
+            }
+        };
+    </script>
+
+    <!-- Docsify -->
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+
+    <!-- Fitur pencarian -->
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+
+</body>
+</html>
